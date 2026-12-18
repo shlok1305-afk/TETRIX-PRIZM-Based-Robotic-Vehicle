@@ -46,3 +46,61 @@ flowchart TD
     E --> F[Vehicle Movement]
     G[Battery Pack] -.-> B
     G -.-> D
+
+
+*Conceptual architecture representing the main hardware components.*
+
+## Working Principle
+
+1. The TETRIX PRIZM controller acts as the main processing unit.
+2. Manual control inputs determine vehicle movement.
+3. The controller manages the operation of the DC motors.
+4. The ultrasonic sensor provides distance-sensing capability.
+5. The mechanical chassis supports the integrated hardware components.
+
+## My Contributions
+
+- Mechanical assembly of the robotic vehicle.
+- Familiarisation with the TETRIX PRIZM development platform.
+- DC motor interfacing and movement control.
+- Ultrasonic sensor integration.
+- Hardware assembly and functional testing.
+
+## Skills Demonstrated
+
+- Robotics
+- Embedded Systems
+- Microcontroller Interfacing
+- DC Motor Control
+- Sensor Integration
+- Mechanical Assembly
+- Hardware Prototyping
+- System Integration
+
+## Training and Internship
+
+**Programme:** Infosys Springboard Maker Lab Internship
+
+**Location:** AKTU, Lucknow, Uttar Pradesh
+
+**Project Type:** Individual robotics project
+
+## Future Improvements
+
+- Autonomous navigation
+- Ultrasonic obstacle avoidance
+- Wireless mobile application control
+- Closed-loop motor speed control
+
+## Project Gallery
+
+Project photographs and demonstration video will be added.
+
+## Developer
+
+**Shlok Shukla**
+
+B.Tech - Electronics and Communication Engineering
+
+[LinkedIn](https://www.linkedin.com/in/shlokshukla1305) |
+[GitHub](https://github.com/shlok1305-afk)
