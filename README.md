@@ -58,6 +58,35 @@ flowchart TD
 4. The ultrasonic sensor provides distance-sensing capability.
 5. The mechanical chassis supports the integrated hardware components.
 
+## Reference Firmware
+
+An educational reference implementation based on the official TETRIX PRIZM Arduino library is included to illustrate motor control and sensor interfacing.
+
+### Firmware Features
+
+- Manual directional control
+- DC motor power control
+- Ultrasonic distance measurement
+- Serial Monitor command interface
+- Stop functionality
+- Simulation mode
+
+### Software Requirements
+
+- Arduino IDE
+- TETRIX PRIZM Arduino Library (for hardware mode)
+- Embedded C/C++
+
+### Source Code
+
+[View TETRIX PRIZM Reference Firmware](tetrix_prizm_reference.ino)
+
+### Reference and Attribution
+
+[Pitsco - TETRIX PRIZM and Arduino IDE Reference Guide](https://asset.pitsco.com/sharedimages/resources/tetrixprizm-arduinoide-referenceguide.pdf)
+
+**Disclaimer:** This AI-assisted educational reference firmware was prepared for portfolio documentation. It is not the original workshop code. Motor configuration, sensor port assignments and the Serial Monitor interface are illustrative. Simulation checks have been performed, but compilation against the PRIZM library and physical hardware testing remain pending.
+
 ## My Contributions
 
 - Mechanical assembly of the robotic vehicle.
