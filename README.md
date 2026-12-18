@@ -46,7 +46,7 @@ flowchart TD
     E --> F[Vehicle Movement]
     G[Battery Pack] -.-> B
     G -.-> D
-
+```
 
 *Conceptual architecture representing the main hardware components.*
 
@@ -94,7 +94,35 @@ flowchart TD
 
 ## Project Gallery
 
-Project photographs and demonstration video will be added.
+### Completed Robotic Vehicle
+
+<img src="tetrix-robot-prototype.webp.webp" width="450" alt="TETRIX robotic vehicle">
+
+*Completed TETRIX PRIZM-based robotic vehicle with ultrasonic sensor integration.*
+
+### PRIZM Controller and Hardware Integration
+
+<img src="prizm-controller-integration.webp.webp" width="450" alt="PRIZM controller integration">
+
+*Controller mounting, motor interfacing and electrical assembly.*
+
+### Infosys Springboard Maker Lab
+
+<img src="infosys-maker-lab.webp.webp" width="650" alt="Infosys Springboard Maker Lab">
+
+*Robotic vehicle showcased at the Infosys Springboard Maker Lab.*
+
+### Robotics Prototype Showcase
+
+<img src="maker-lab-robot-showcase.jpg" width="750" alt="Robotics prototype showcase">
+
+*TETRIX-based robotic vehicles displayed at the Maker Lab, AKTU, Lucknow.*
+
+## Hardware Walkthrough
+
+https://github.com/user-attachments/assets/cab5e43a-c5e6-4821-9456-db6ca7134965
+
+A closer view of the robotic vehicle, mechanical assembly, ultrasonic sensor and TETRIX PRIZM controller.
 
 ## Developer
 
